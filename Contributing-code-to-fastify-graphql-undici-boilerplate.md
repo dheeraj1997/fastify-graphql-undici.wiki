@@ -1,5 +1,3 @@
-# Contributing code to fastify-graphql-undici boilerplate.
-
 _These instructions are for developers who'd like to contribute code to improve the fastify-graphql-undici boilerplate._
 
 Thanks for your interest in improving the fastify-graphql-undici boilerplate! This page explains how you can get involved.
